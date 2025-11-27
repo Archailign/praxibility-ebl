@@ -243,10 +243,10 @@ praxibility-ebl/
 ├── CONTRIBUTING.md                              # Contribution guidelines
 ├── LICENSE                                      # Apache 2.0
 │
-├── docs/                                        # Reference Documentation
-│   ├── ebl-overview.md                         # Architecture + Lexicon
-│   ├── ebl-classes.md                          # Class reference
-│   └── data_model/                             # ERM schemas
+├── data_model/                                  # ERM schemas (INT & UUID)
+│   ├── README.md                               # Schema documentation
+│   ├── entity_relationship_model.txt           # INT-based schema
+│   └── erm_schema.txt                          # UUID-based schema
 │
 └── EBL_v0.85/                                  # Current Version
  ├── CHANGELOG.md                            # Version history
@@ -346,7 +346,7 @@ DataObject DO_Payment {
 
 **Permission Model**: `Input` = Write, `Output` = Read
 
-For complete syntax and validation rules, see [**ebl-classes.md**](docs/ebl-classes.md).
+For complete class syntax and validation rules, see [**HOWTO.md**](EBL_v0.85/HOWTO.md).
 
 ---
 
@@ -358,9 +358,9 @@ For complete syntax and validation rules, see [**ebl-classes.md**](docs/ebl-clas
 - **[TESTING.md](EBL_v0.85/TESTING.md)** - Testing strategy for all verticals
 
 ### Technical Reference
-- **[ebl-overview.md](docs/ebl-overview.md)** - Architecture, lexicon, and ArchiMate mapping
-- **[ebl-classes.md](docs/ebl-classes.md)** - Detailed class specifications and validation rules
-- **[data_model/](docs/data_model/)** - ERM schemas (UUID-based and INT-based)
+- **[HOWTO.md](EBL_v0.85/HOWTO.md)** - Quick reference for EBL classes and syntax
+- **[TESTING.md](EBL_v0.85/TESTING.md)** - Testing strategy and validation guide
+- **[data_model/](data_model/)** - ERM schemas (UUID-based and INT-based)
 
 ### Vertical Documentation
 - **[verticals/README.md](EBL_v0.85/verticals/README.md)** - Overview of all verticals

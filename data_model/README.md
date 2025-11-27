@@ -2,6 +2,17 @@
 
 This directory contains SQL schema definitions for the EBL Enterprise Relationship Model, which provides the data foundation for traceability between business goals, requirements, capabilities, and technical implementations.
 
+## Quick Start
+
+**Choose your schema based on your architecture:**
+
+| Schema File | ID Type | Best For | File Size |
+|-------------|---------|----------|-----------|
+| `entity_relationship_model.txt` | UUID | Cloud-native, microservices | 310 lines |
+| `erm_schema.txt` | INT AUTO_INCREMENT | Traditional enterprise DB | 366 lines |
+
+Both schemas implement the same core ERM entities with different primary key strategies.
+
 ## Files
 
 ### 1. `entity_relationship_model.txt`
